@@ -1,0 +1,15 @@
+{
+  "name": "launcher-build",
+  "version": "1.0.0",
+  "description": "Electron Launcher",
+  "main": "main.js",
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.18",
+    "registry-js": "^1.15.1"
+  }
+}
